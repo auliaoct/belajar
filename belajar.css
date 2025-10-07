@@ -1,0 +1,20 @@
+.box{
+    height: 250px;
+    width: 400px;
+    background-color: red;
+    border-radius: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.segitiga{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-bottom: 100px solid black;
+    border-right: 50px solid transparent;
+    transform: rotate(90deg);
+    
+    
+}
